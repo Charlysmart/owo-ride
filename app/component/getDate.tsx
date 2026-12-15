@@ -8,7 +8,7 @@ export default function GetYear() {
     setYear(() => new Date().getFullYear());
   });
   return (
-    <section className="text-white">
+    <section className="text-white md:text-[16px] text-[13px]">
           <p>&copy; {year} owo ride. All rights reserved.</p>
     </section>
   )
