@@ -44,7 +44,7 @@ export default function Home() {
               <p className="flex items-center gap-3"><Check className="bg-green-700 md:w-[20px] w-[16px] md:h-[20px] h-[16px] p-1 text-white rounded-full" /> Safe & Reliable</p>
               <p className="flex items-center gap-3"><Check className="bg-green-700 md:w-[20px] w-[16px] md:h-[20px] h-[16px] p-1 text-white rounded-full" /> Affordable Fares</p>
             </div>
-            <div className="mt-4 bg-white border md:px-4 px-1 flex flex-col md:items-start items-center py-5 rounded-2xl shadow-xl md:text-[16px] text-[12px]">
+            <div className="mt-4 bg-white border border-gray-100 md:px-4 px-1 flex flex-col md:items-start items-center py-5 rounded-2xl shadow-xl md:text-[16px] text-[12px]">
               <div className="flex gap-4 mt-4">
                 <div className="flex items-center gap-2 bg-green-800 rounded-t-xl text-white w-fit px-5 py-1">
                   <CarFront className="md:w-[30px] w-[16px]" />
