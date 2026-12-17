@@ -15,7 +15,7 @@ const year = GetYear
 
 export default function Home() {
   return (
-    <div>
+    <div className="bg-white">
       {/* Header section */}
       <section className="relative w-full h-screen overflow-hidden">
         <Image src={banner} alt="Client ordering ride from owo ride" className="w-full h-full object-cover" />
