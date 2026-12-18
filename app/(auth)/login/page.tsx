@@ -8,11 +8,11 @@ import './style.css';
 export default function Login () {
     return (
         <main className="bg-white text-black h-screen flex justify-center items-center">
-            <div className="w-[80%] rounded-2xl shadow-2xl h-[90%] flex *:w-1/2">
-                <section className="h-full overflow-hidden relative">
+            <div className="lg:w-[80%] w-[95%] rounded-2xl shadow-2xl h-[90%] md:flex *:md:w-1/2 *:w-full">
+                <section className="h-full overflow-hidden relative md:block hidden">
                     <Image src={loginImage} alt="Woman Booking Owo Ride" className="w-full h-full object-cover" />
                     <div className="features feature-one">
-                        <div className="features feature-two text-[13px] px-10">
+                        <div className="features feature-two lg:text-[13px] lg:justify-around justify-between text-[11px] lg:px-10 px-5">
                             <div className="flex flex-col items-center">
                                 <ShieldCheck />
                                 <p>Safe & Secure Rides</p>
@@ -28,13 +28,13 @@ export default function Login () {
                         </div>
                     </div>
                 </section>
-                <section className="space-y-5 h-full w-full px-20 py-10 gap-10 overflow-y-auto">
+                <section className="space-y-5 h-full w-full lg:px-20 px-5 py-10 gap-10 overflow-y-auto">
                     <div className="flex flex-col items-center">
                         <div className="w-25">
                             <Image src={logo} alt="Logo" />
                         </div>
                         <div className="flex flex-col items-center">
-                            <h1 className="font-bold font-mono text-[25px]">Welcome Back!</h1>
+                            <h1 className="font-bold font-mono lg:text-[25px] text-[20px]">Welcome Back!</h1>
                             <p className="font-serif">Login to your Owo Ride account and get moving.</p>
                         </div>
                     </div>
@@ -45,7 +45,7 @@ export default function Login () {
                         </div>
                         <div className="flex gap-2 h-12 w-full border-2 p-2 border-gray-200 rounded-xl">
                             <LockKeyhole className="w-6 h-full text-green-800" />
-                            <input type="text" name="email-phone" id="emailPhone" placeholder="Password" className="text-[13px] text-gray-600 w-[calc(100%-32px)] outline-0" />
+                            <input type="password" name="password" id="password" placeholder="Password" className="text-[13px] text-gray-600 w-[calc(100%-32px)] outline-0" />
                             <button className="w-10 h-full text-green-800"><EyeOff size={20} /></button>
                         </div>
                     </div>

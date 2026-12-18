@@ -5,7 +5,6 @@
     width: 100%;
     color: white;
     display: flex;
-    justify-content: space-around;
     align-items: center;
     clip-path: ellipse(150% 100% at 0% 100%);
 }
