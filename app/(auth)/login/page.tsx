@@ -1,9 +1,9 @@
 import Image from "next/image";
-import logo from "../../../public/images/logo.png";
-import googleIcon from "../../../public/images/google_icon.jpg";
-import loginImage from "../../../public/images/Woman_booking_ride_with_smartphone_cd575555_2K.jpg"
+import logo from "@/public/images/logo.png";
+import googleIcon from "@/public/images/google_icon.jpg";
+import loginImage from "@/public/images/Woman_booking_ride_with_smartphone_cd575555_2K.jpg"
 import { ArrowRight, Check, EyeOff, Headset, LockKeyhole, ShieldCheck, Smartphone, Zap } from "lucide-react";
-import { AuthButton, AuthButtonOutline } from "../button";
+import { AuthButton, AuthButtonOutline } from "@/app/component/button";
 import '../style.css';
 export default function Login () {
     return (

@@ -1,13 +1,13 @@
 'use client';
 import Image from "next/image";
-import logo from "../public/images/logo.png";
-import banner from "../public/images/Woman_booking_ride_with_smartphone_c96d5caf_2K.jpg";
-import greenBg from "../public/images/green_background.jpg";
-import purpleBg from "../public/images/purple_background.jpg";
-import suv from "../public/images/suv.png";
-import rider from "../public/images/rider.png";
-import driverBg from "../public/images/Rider_giving_thumbs_up_df4b1976_2K.jpg";
-import Button from "./component/button";
+import logo from "@/public/images/logo.png";
+import banner from "@/public/images/Woman_booking_ride_with_smartphone_c96d5caf_2K.jpg";
+import greenBg from "@/public/images/green_background.jpg";
+import purpleBg from "@/public/images/purple_background.jpg";
+import suv from "@/public/images/suv.png";
+import rider from "@/public/images/rider.png";
+import driverBg from "@/public/images/Rider_giving_thumbs_up_df4b1976_2K.jpg";
+import { Button } from "./component/button";
 import { ArrowRight, ArrowRightLeft, CarFront, Check, CheckCircleIcon, CreditCard, Earth, Headset, MapPin, Motorbike, Navigation, ShieldCheck, Star, User, Users, Zap } from "lucide-react";
 import GetYear from "./component/getDate";
 

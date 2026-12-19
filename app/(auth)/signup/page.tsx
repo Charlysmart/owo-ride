@@ -3,7 +3,7 @@ import logo from "../../../public/images/logo.png";
 import googleIcon from "../../../public/images/google_icon.jpg";
 import registerImage from "../../../public/images/Car_and_motorcycle_parked_652d997c_2K.jpg"
 import { ArrowRight, CarFront, Check, EyeOff, Headset, LockKeyhole, Phone, ShieldCheck, Smartphone, User, User2, Zap } from "lucide-react";
-import { AuthButton, AuthButtonOutline } from "../button";
+import { AuthButton, AuthButtonOutline } from "../../component/button";
 import '../style.css';
 export default function SignUp () {
     return (
