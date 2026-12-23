@@ -15,9 +15,9 @@ const year = GetYear
 
 export default function Home() {
   return (
-    <div className="bg-white">
+    <div className="bg-white text-black">
       {/* Header section */}
-      <section className="relative w-full h-screen overflow-hidden">
+      <section className="relative w-full md:h-screen h-[80vh] overflow-hidden">
         <Image src={banner} alt="Client ordering ride from owo ride" className="w-full h-full object-cover" />
         <header className="flex justify-between w-full h-[10vh] fixed top-0 z-100 lg:px-20 px-5 py-10 backdrop-blur-md">
           <section className="md:w-[20%] flex justify-start items-center">
@@ -33,7 +33,7 @@ export default function Home() {
           <section className="w-[30%] flex justify-end items-center list-none gap-10 text-xl">
             <Button label="Login" extraClass="border border-green-700 text-green-800 px-4 py-2 lg:block hidden" />
             <Button label="Sign up" extraClass="bg-green-800 text-white px-4 py-2 lg:block hidden" />
-            <Button label="Login" extraClass="bg-green-800 text-white px-4 py-2 md:text-[16px] text-[13px]" />
+            <Button label="Login" extraClass="bg-green-800 text-white px-4 py-2 md:text-[16px] lg:hidden text-[13px]" />
           </section>
         </header>
         <div className="banner-gradient h-full lg:w-1/2 w-full absolute top-0 left-0 lg:px-20 md:px-5 px-1.5">
@@ -79,19 +79,19 @@ export default function Home() {
         <section className="flex md:flex-row flex-col items-start lg:p-10 py-10 md:px-1 px-1 *:md:w-1/4 *:md:not-last:border-r-2 *:border-gray-300 ">
           <div className="flex items-center justify-center font-mono gap-4">
             <ShieldCheck size={40} fill="green" color="white" />
-            <p className="font-semibold lg:text-[13px] text-[10px]">Trusted by Millions</p>
+            <p className="font-semibold lg:text-[13px] md:text-[10px] text-[13px]">Trusted by Millions</p>
           </div>
           <div className="flex items-center justify-center font-mono gap-4">
             <Zap size={40} fill="green" color="white" />
-            <p className="font-semibold lg:text-[13px] text-[10px]">Fast Booking & Arrival</p>
+            <p className="font-semibold lg:text-[13px] md:text-[10px] text-[13px]">Fast Booking & Arrival</p>
           </div>
           <div className="flex items-center justify-center font-mono gap-4">
             <Headset size={40} color="green" />
-            <p className="font-semibold lg:text-[13px] text-[10px]">24/7 Support</p>
+            <p className="font-semibold lg:text-[13px] md:text-[10px] text-[13px]">24/7 Support</p>
           </div>
           <div className="flex items-center justify-center font-mono gap-4">
             <CreditCard size={40} fill="green" color="white" />
-            <p className="font-semibold lg:text-[13px] text-[10px]">Multiple Payments Options</p>
+            <p className="font-semibold lg:text-[13px] md:text-[10px] text-[13px]">Multiple Payments Options</p>
           </div>
         </section>
 
@@ -194,7 +194,7 @@ export default function Home() {
               <p className="lg:text-[16px] text-[13px]">Your safety is our priority. All rides are tracked, and drivers are verified.</p>
             </div>
           </div> 
-          <div className="lg:w-[50%] md:w-[60%] flex items-center justify-between lg:px-10 px-2 md:py-0 py-2 md:rounded-l-full shadow-xl">
+          <div className="lg:w-[50%] md:w-[60%] flex items-center justify-between lg:px-10 px-2 md:py-0 py-2 md:rounded-l-full md:shadow-xl">
             <section className="flex items-center gap-4">
               <Star size={30} fill="green" color="green" />
               <div className="lg:text-[16px] text-[13px]">

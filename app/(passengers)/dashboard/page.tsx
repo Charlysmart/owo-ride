@@ -7,21 +7,22 @@ import suv from "@/public/images/suv.png";
 import bike from "@/public/images/rider.png";
 import "./style.css";
 import SideBar from "../components/sidebar";
+import MobileNav from "../components/mobilenav";
 
 export default function PassengerDashboard () {
     return(
-        <div className="bg-white text-black w-full h-screen flex justify-between overflow-hidden">
-            <aside className="w-[20%] border">
+        <div className="bg-white text-black w-full md:h-screen md:flex block justify-between overflow-hidden">
+            <aside className="lg:w-[20%] w-[40%] border md:block hidden">
                 <SideBar />
             </aside>
-            <main className="w-[80%] px-10 py-10 overflow-y-auto">
-                <section className="flex justify-between">
-                    <div className="w-[60%]">
+            <main className="lg:w-[80%] md:w-[60%] w-full lg:px-10 md:px-5 md:mb-0 mb-25 relative px-2 py-10 overflow-y-scroll border-amber-300">
+                <section className="flex justify-between relative overflow-hidden">
+                    <div className="w-[60%] z-100 p-5">
                         <h1 className="font-mono font-semibold">Good morning, <br />Chiemerie</h1>
                         <p className="text-[13px]">Where are you headed today?</p>
                     </div>
-                    <div className="flex item-start justify-end w-[30%] gap-5">
-                        <div className="flex gap-2 items-center border-2 border-gray-200 p-2 rounded-full h-12">
+                    <div className="flex item-start justify-end w-[30%] gap-5 z-100 p-5">
+                        <div className="lg:flex hidden gap-2 items-center border-2 border-gray-200 p-2 rounded-full h-12">
                             <Wallet color="green" className="" />
                             <span className="text-[13px] font-sans font-semibold">₦2,500<span>.00</span></span>
                             <button className="bg-green-700 w-6 h-6 flex items-center justify-center rounded-full p-1">
@@ -38,7 +39,7 @@ export default function PassengerDashboard () {
                 </section>
 
                 <section className="flex items-center gap-4 mt-5">
-                    <div className="p-3 rounded-3xl shadow-2xl shadow-gray-300 space-y-4 w-[65%]">
+                    <div className="p-3 rounded-3xl shadow-2xl shadow-gray-300 space-y-4 lg:w-[65%] w-full">
                         <div className="flex gap-4">
                             <AuthButton label = {
                                 <>
@@ -51,17 +52,17 @@ export default function PassengerDashboard () {
                                 </>
                             } />
                         </div>
-                        <div className="flex gap-4">
-                            <div className="shadow flex h-20 py-1 rounded-2xl w-[40%]">
+                        <div className="flex lg:flex-nowrap justify-center flex-wrap gap-4">
+                            <div className="shadow flex h-20 py-1 rounded-2xl lg:w-[40%] w-full">
                                 <div className="w-15 flex justify-center">
                                     <MapPin fill="green" color="white" className="w-10 h-full" />
                                 </div>
                                 <div className="*:block w-[calc(100%-80px)]">
                                     <label htmlFor="from" className="text-[13px] font-semibold text-gray-700">From</label>
-                                    <input type="search" value="" placeholder="Enter current location" className="text-[15px] border-2 border-gray-200 p-2 rounded w-full outline-green-800" />
+                                    <input type="search" placeholder="Enter current location" className="text-[15px] border-2 border-gray-200 p-2 rounded w-full outline-green-800" />
                                 </div>
                             </div>
-                            <div className="shadow flex h-20 py-1 rounded-2xl w-[40%]">
+                            <div className="shadow flex h-20 py-1 rounded-2xl lg:w-[40%] w-full">
                                 <div className="w-15 flex justify-center">
                                     <MapPin fill="red" color="white" className="w-10 h-full" />
                                 </div>
@@ -74,11 +75,11 @@ export default function PassengerDashboard () {
                                 <>
                                     Book Ride <ArrowRight />
                                 </>
-                            } extraClass="bg-green-800 w-[20%] h-20 text-white" />
+                            } extraClass="bg-green-800 lg:w-[20%] w-full h-20 text-white" />
                         </div>
                     </div>
 
-                    <div className="h-55 rounded-3xl relative overflow-hidden w-[35%]">
+                    <div className="h-55 lg:block hidden rounded-3xl relative overflow-hidden w-[35%]">
                         <Image src={bookRide} alt="Woman booking ride" className="h-full w-full object-cover object-center" />
                         <div className="w-full h-full bg-green-800 opacity-30 absolute top-0 left-0"/>
                         <div className="w-[50%] h-full flex flex-col justify-center px-7 absolute top-0 left-0 text-white">
@@ -90,8 +91,8 @@ export default function PassengerDashboard () {
                     </div>
                 </section>
 
-                <section className="flex justify-between mt-5">
-                    <section className="w-[68%] space-y-10">
+                <section className="flex lg:flex-row flex-col justify-between mt-5">
+                    <section className="lg:w-[68%] w-full space-y-10">
                         <div className="w-full h-75 border rounded-3xl">
 
                         </div>
@@ -108,34 +109,36 @@ export default function PassengerDashboard () {
                                 </p>
                             </div>
                             <table className="w-full mt-3 *:mt-2">
-                                <tr className="h-15">
-                                    <td className="w-25">
-                                        <Image src={suv} alt="Car Ride" className="w-22" />
-                                    </td>
-                                    <td className="w-[calc(100%-200px)]">
-                                        <p className="text-[13px]">Today, 8:24 AM</p>
-                                        <p className="font-semibold text-[15px]">Lekki → Victoria Island</p>
-                                    </td>
-                                    <td className="w-25">
-                                        <span className="rounded-full bg-green-100 p-2 text-[13px] text-green-800 font-serif font-medium w-full flex items-center justify-center">Completed</span>
-                                    </td>
-                                </tr>
-                                <tr className="h-15">
-                                    <td className="w-25">
-                                        <Image src={bike} alt="Car Ride" className="w-22" />
-                                    </td>
-                                    <td className="w-[calc(100%-200px)]">
-                                        <p className="text-[13px]">Today, 8:24 AM</p>
-                                        <p className="font-semibold text-[15px]">Lekki → Victoria Island</p>
-                                    </td>
-                                    <td className="w-25">
-                                        <span className="rounded-full bg-red-100 p-2 text-[13px] text-red-800 font-serif font-medium w-full flex items-center justify-center">Cancelled</span>
-                                    </td>
-                                </tr>
+                                <tbody>
+                                    <tr className="h-15">
+                                        <td className="w-25 lg:table-cell hidden">
+                                            <Image src={suv} alt="Car Ride" className="w-22" />
+                                        </td>
+                                        <td className="lg:w-[calc(100%-200px)] w-[calc(100%-100px)]">
+                                            <p className="text-[13px]">Today, 8:24 AM</p>
+                                            <p className="font-semibold text-[15px]">Lekki → Victoria Island</p>
+                                        </td>
+                                        <td className="w-25">
+                                            <span className="rounded-full bg-green-100 p-2 text-[13px] text-green-800 font-serif font-medium w-full flex items-center justify-center">Completed</span>
+                                        </td>
+                                    </tr>
+                                    <tr className="h-15">
+                                        <td className="w-25 lg:table-cell hidden">
+                                            <Image src={bike} alt="Car Ride" className="w-22" />
+                                        </td>
+                                        <td className="lg:w-[calc(100%-200px)] w-[calc(100%-100px)]">
+                                            <p className="text-[13px]">Today, 8:24 AM</p>
+                                            <p className="font-semibold text-[15px]">Lekki → Victoria Island</p>
+                                        </td>
+                                        <td className="w-25">
+                                            <span className="rounded-full bg-red-100 p-2 text-[13px] text-red-800 font-serif font-medium w-full flex items-center justify-center">Cancelled</span>
+                                        </td>
+                                    </tr>
+                                </tbody>
                             </table>
                         </div>
                     </section>
-                    <section className="w-[30%] space-y-10">
+                    <section className="lg:w-[30%] w-full space-y-10">
                         <div className="p-5 space-y-5 shadow rounded-2xl">
                             <h2 className="text-green-900 flex items-center gap-2 text-[20px] font-semibold font-serif">
                                 <Zap /> Quick Actions
@@ -171,6 +174,9 @@ export default function PassengerDashboard () {
                     </section>
                 </section>
             </main>
+            <footer className="md:hidden">
+                <MobileNav />
+            </footer>
         </div>
     )
 }
