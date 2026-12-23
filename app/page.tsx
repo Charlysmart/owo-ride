@@ -143,39 +143,39 @@ export default function Home() {
             <h2 className="flex gap-1 items-center text-green-700 font-semibold lg:text-[16px] text-[13px]"><span className="block w-6 h-1 bg-green-600" />How it Works</h2>
             <h3 className="font-bold lg:text-[30px] text-[20px] lg:leading-8 leading-7 mb-2">Get moving in 4 simple steps</h3>
           </div>
-          <div className="lg:w-[72%] flex flex-wrap gap-y-5 justify-between items-start">
-            <section className="flex md:w-[24%] w-1/2 justify-between items-center">
-              <div className="flex">
+          <div className="lg:w-[72%] flex flex-wrap gap-y-5 justify-between items-center">
+            <section className="flex lg:w-[24%] w-1/2 justify-between items-center lg:px-2 md:px-1">
+              <div className="flex items-center lg:w-[80%] w-full">
                 <p className="w-7 h-7 flex items-center justify-center font-semibold rounded-full bg-green-800 text-white">1</p>
                 <div className="flex flex-col items-center w-[calc(90%-28px)]">
                   <User size={30} color="green" />
                   <p className="font-semibold text-center lg:text-[16px] text-[13px]">Create an Account.</p>
                 </div>
               </div>
-              <ArrowRight className="text-gray-400" />
+              <ArrowRight className="text-gray-400 lg:block hidden" />
             </section>
-            <section className="flex md:w-[24%] w-1/2 justify-between items-center">
-              <div className="flex">
+            <section className="flex lg:w-[24%] w-1/2 justify-between items-center lg:px-2 md:px-1">
+              <div className="flex items-center lg:w-[80%] w-full">
                 <p className="w-7 h-7 flex items-center justify-center font-semibold rounded-full bg-green-800 text-white">2</p>
                 <div className="flex flex-col items-center w-[calc(90%-28px)]">
                   <MapPin size={30} color="green" />
                   <p className="font-semibold text-center lg:text-[16px] text-[13px]">Request a Ride.</p>
                 </div>
               </div>
-              <ArrowRight className="text-gray-400 md:block hidden" />
+              <ArrowRight className="text-gray-400 lg:block hidden" />
             </section>
-            <section className="flex md:w-[24%] w-1/2 justify-between items-center">
-              <div className="flex">
+            <section className="flex lg:w-[24%] w-1/2 justify-between items-center lg:px-2 md:px-1">
+              <div className="flex items-center lg:w-[80%] w-full">
                 <p className="w-7 h-7 flex items-center justify-center font-semibold rounded-full bg-green-800 text-white">3</p>
                 <div className="flex flex-col items-center w-[calc(90%-28px)]">
                   <CarFront size={30} color="green" />
                   <p className="font-semibold text-center lg:text-[16px] text-[13px]">Track Your Driver in Real-Time.</p>
                 </div>
               </div>
-              <ArrowRight className="text-gray-400" />
+              <ArrowRight className="text-gray-400 lg:block hidden" />
             </section>
-            <section className="flex md:w-[24%] w-1/2 justify-between items-center">
-              <div className="flex">
+            <section className="flex lg:w-[24%] w-1/2 justify-between items-center lg:px-2 md:px-1">
+              <div className="flex items-center lg:w-[80%] w-full">
                 <p className="w-7 h-7 flex items-center justify-center font-semibold rounded-full bg-green-800 text-white">4</p>
                 <div className="flex flex-col items-center w-[calc(90%-28px)]">
                   <CheckCircleIcon size={30} color="green" />
@@ -186,7 +186,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="bg-green-100 rounded-xl overflow-hidden pl-5 flex md:flex-row flex-col mt-15">
+        <section className="bg-green-100 rounded-xl overflow-hidden lg:pl-5 flex md:flex-row flex-col mt-15">
           <div className="flex items-center gap-4 lg:w-[50%] md:w-[40%] py-5">
             <ShieldCheck size={40} color="green" />
             <div className="w-[60%]">
@@ -194,7 +194,7 @@ export default function Home() {
               <p className="lg:text-[16px] text-[13px]">Your safety is our priority. All rides are tracked, and drivers are verified.</p>
             </div>
           </div> 
-          <div className="lg:w-[50%] md:w-[60%] flex items-center justify-between lg:px-10 px-2 md:py-0 py-2 md:rounded-l-full md:shadow-xl">
+          <div className="lg:w-[50%] md:w-[60%] flex items-center justify-between lg:px-10 px-1 md:py-0 py-2 md:rounded-l-full md:shadow-xl">
             <section className="flex items-center gap-4">
               <Star size={30} fill="green" color="green" />
               <div className="lg:text-[16px] text-[13px]">

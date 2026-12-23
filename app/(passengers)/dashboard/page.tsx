@@ -17,11 +17,11 @@ export default function PassengerDashboard () {
             </aside>
             <main className="lg:w-[80%] md:w-[60%] w-full lg:px-10 md:px-5 md:mb-0 mb-25 relative px-2 py-10 overflow-y-scroll border-amber-300">
                 <section className="flex justify-between relative overflow-hidden">
-                    <div className="w-[60%] z-100 p-5">
+                    <div className="w-[60%] z-100">
                         <h1 className="font-mono font-semibold">Good morning, <br />Chiemerie</h1>
                         <p className="text-[13px]">Where are you headed today?</p>
                     </div>
-                    <div className="flex item-start justify-end w-[30%] gap-5 z-100 p-5">
+                    <div className="flex item-start justify-end w-[30%] gap-5 z-100">
                         <div className="lg:flex hidden gap-2 items-center border-2 border-gray-200 p-2 rounded-full h-12">
                             <Wallet color="green" className="" />
                             <span className="text-[13px] font-sans font-semibold">₦2,500<span>.00</span></span>

@@ -35,7 +35,7 @@ export default function Login () {
                         </div>
                         <div className="flex flex-col items-center">
                             <h1 className="font-bold font-mono lg:text-[25px] text-[20px]">Welcome Back!</h1>
-                            <p className="font-serif">Login to your Owo Ride account and get moving.</p>
+                            <p className="font-serif text-center">Login to your Owo Ride account and get moving.</p>
                         </div>
                     </div>
                     <div className="w-full space-y-10">
