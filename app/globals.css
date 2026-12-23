@@ -28,3 +28,9 @@ body {
 .banner-gradient {
   background: linear-gradient(to right, white 0%, white 30%, rgba(255, 255, 255, 0.6) 65%, transparent 100%);
 }
+
+@media (max-width: 546px) {
+  .banner-gradient {
+    background: linear-gradient(to right, white 0%, white 10%, rgba(255, 255, 255, 0.6) 35%, transparent 100%);
+  }
+}
